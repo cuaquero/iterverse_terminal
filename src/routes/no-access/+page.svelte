@@ -8,6 +8,10 @@
 		Your sign-in was verified, but it isn't rostered to any course that grants access to
 		Iterverse Terminal. Ask your instructor for an enrollment link, then try again.
 	</p>
+	<p class="text-secondary">
+		Not sure what to check?
+		<a href="https://iterverse.net/help/no-active-enrollment">Read what to try</a>.
+	</p>
 </div>
 
 <style>
