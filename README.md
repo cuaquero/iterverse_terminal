@@ -17,7 +17,7 @@ licensed). `URL_ASSETS` in `src/config.js` still points at `assets.sandbox.bio`.
 It's part of **Iterverse**, BTECH IT's umbrella platform alongside
 [Library](https://github.com/cuaquero/iterverse_library),
 [Reps](https://github.com/cuaquero/iterverse_reps),
-[Labs](https://github.com/cuaquero/iterverse_labs),
+[Sandbox](https://github.com/cuaquero/iterverse_labs),
 [Hub](https://github.com/cuaquero/iterverse_hub) (the shared roster/
 entitlement service this repo depends on),
 [Simulations](https://github.com/cuaquero/iterverse_simulations),
@@ -25,7 +25,7 @@ entitlement service this repo depends on),
 [Scripts](https://github.com/cuaquero/iterverse_scripts),
 [HelpDesk](https://github.com/cuaquero/iterverse_helpdesk),
 [Type](https://github.com/cuaquero/iterverse_type), and
-[Scheduler](https://github.com/cuaquero/iterverse_scheduler). See the Labs
+[Scheduler](https://github.com/cuaquero/iterverse_scheduler). See the Sandbox
 repo's `design-system/` for the shared brand tokens and Iterverse mark
 every product draws from.
 
