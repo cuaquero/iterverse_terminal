@@ -18,6 +18,11 @@ function decodeJson(b64url) {
 
 let cachedKeys = null;
 let cachedTeamDomain = null;
+// Forced refetch on an unknown kid is allowed at most once per minute per
+// isolate, so a flood of forged tokens with random kids can't turn every
+// request into a fetch of the certs endpoint.
+let lastKeyRefetch = 0;
+const KEY_REFETCH_MIN_MS = 60_000;
 
 async function loadKeys(teamDomain) {
   if (cachedKeys && cachedTeamDomain === teamDomain) return cachedKeys;
@@ -59,7 +64,8 @@ export async function verifyAccessJwt(jwt, teamDomain, expectedAud) {
 
     let keys = await loadKeys(teamDomain);
     let key = keys.get(header.kid);
-    if (!key) {
+    if (!key && Date.now() - lastKeyRefetch > KEY_REFETCH_MIN_MS) {
+      lastKeyRefetch = Date.now();
       cachedKeys = null;
       keys = await loadKeys(teamDomain);
       key = keys.get(header.kid);
