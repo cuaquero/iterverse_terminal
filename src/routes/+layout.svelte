@@ -63,7 +63,7 @@ onMount(() => {
 				<NavLink href="/" active={path === "/"} data-sveltekit-reload>Labs</NavLink>
 			</NavItem>
 			<NavItem>
-				<NavLink href="/tutorials/playground" active={path.startsWith("/tutorials/playground")} data-sveltekit-reload>Sandbox</NavLink>
+				<NavLink href="/tutorials/playground" active={path.startsWith("/tutorials/playground")} data-sveltekit-reload>Practice</NavLink>
 			</NavItem>
 			<!-- Delete this dropdown if you removed /src/routes/playgrounds -->
 			<Dropdown nav inNavbar>

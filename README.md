@@ -35,7 +35,7 @@ every product draws from.
 | --- | --- |
 | Terminal Basics | `src/content/terminal-basics` |
 | Terminal Exercises | `src/content/carpentries-shell-novice` |
-| Sandbox terminal | `src/content/playground` (route `/tutorials/playground`) |
+| Practice terminal | `src/content/playground` (route `/tutorials/playground`) |
 
 Labs can also be authored in the browser at `/admin` (see "Access and admin"
 below). Those are stored in D1 and merged into the home page list at runtime.

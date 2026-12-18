@@ -17,7 +17,7 @@ import LabList from "$components/LabList.svelte";
 
 <div class="mt-3 p-4 border rounded-3 d-flex justify-content-between align-items-center gap-4" style="background:#f7f7f8">
 	<div>
-		<h2 class="fw-bold mb-1" style="font-size: 16px">Sandbox terminal</h2>
+		<h2 class="fw-bold mb-1" style="font-size: 16px">Practice terminal</h2>
 		<p class="text-secondary mb-0">An empty shell with no lesson attached, for practice and demonstrations.</p>
 	</div>
 	<Button outline color="dark" href="/tutorials/playground" class="text-nowrap">Open terminal</Button>
