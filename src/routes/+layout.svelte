@@ -40,6 +40,8 @@ onMount(() => {
 	navigate straight into the real app from a public page like /no-access.
 	Check this before adding any new href here.
 -->
+<a class="visually-hidden-focusable skip-link-terminal" href="#main-content">Skip to main content</a>
+
 <Navbar light container color="white" expand="md" class="border-bottom">
 	<NavbarBrand href="/" data-sveltekit-reload>
 		<!-- Inline, not <img src="...svg">: an externally-referenced SVG renders
@@ -104,11 +106,23 @@ onMount(() => {
 	</Collapse>
 </Navbar>
 
-<Container class="mt-4">
-	<slot />
-</Container>
+<div id="main-content" tabindex="-1">
+	<Container class="mt-4">
+		<slot />
+	</Container>
+</div>
 
 <style>
+.skip-link-terminal:focus {
+	position: fixed;
+	top: 0.5rem;
+	left: 0.5rem;
+	z-index: 2000;
+	padding: 0.5rem 0.9rem;
+	background: #36393b;
+	color: #fff;
+	border-radius: 6px;
+}
 :global(body) {
 	font-family: "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
 }
